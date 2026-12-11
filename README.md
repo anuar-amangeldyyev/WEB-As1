@@ -1,6 +1,6 @@
 # BMI Calculator
 
-## Student Information
+## Info
 
 - **Name:** Anuar Amangeldyyev
 - **Group:** SE-2510
